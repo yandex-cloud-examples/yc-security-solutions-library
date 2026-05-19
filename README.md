@@ -39,7 +39,7 @@
 
 - 👮 Безопасная конфигурация
   - [Пример безопасной конфигурации Yandex Cloud Object Storage: Terraform](https://github.com/yandex-cloud-examples/yc-s3-secure-bucket)
-  - (Скоро) запрет доступа к метадате
+  - [Запрет доступа к сервису метаданных ВМ](https://github.com/vanhoangkha/yc-deny-metadata-access)
 
 <p align="left">
     <img src="https://github.com/kubernetes/kubernetes/blob/master/logo/logo.svg" alt="Kubernetes logo" width="50"/>

@@ -39,7 +39,7 @@ Checklist for security in the Yandex Cloud infrastructure:
 
 - 👮 Secure configuration
   - [Example of a secure configuration for Yandex Cloud Object Storage: Terraform](https://github.com/yandex-cloud-examples/yc-s3-secure-bucket)
-  - _(Coming soon)_ Denying access to metadata
+  - [Denying access to the VM metadata service](https://github.com/vanhoangkha/yc-deny-metadata-access)
 
 <p align="left">
     <img src="https://github.com/kubernetes/kubernetes/blob/master/logo/logo.svg" alt="Kubernetes logo" width="50"/>
